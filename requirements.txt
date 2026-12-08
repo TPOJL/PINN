@@ -1,0 +1,10 @@
+torch
+numpy
+scipy
+matplotlib
+pandas
+tqdm
+ipywidgets
+ipykernel
+pillow
+pyDOE==0.3.8  # 1.x renamed the module to `pydoe`; the notebook imports `pyDOE`
