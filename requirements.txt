@@ -1,10 +1,20 @@
-torch
+# Core ML & automatic differentiation
+torch>=2.0
+
+# Scientific computing & data handling
 numpy
-scipy
-matplotlib
+scipy          # required by pyDOE
 pandas
+
+# Experimental design (Latin Hypercube Sampling)
+pyDOE==0.3.8   # 1.x renamed the module to `pydoe`; the notebook imports `pyDOE`
+
+# Visualization & GIF animation export
+matplotlib>=3.5
+pillow
+
+# Progress bars & Jupyter notebook environment
 tqdm
 ipywidgets
 ipykernel
-pillow
-pyDOE==0.3.8  # 1.x renamed the module to `pydoe`; the notebook imports `pyDOE`
+jupyterlab
